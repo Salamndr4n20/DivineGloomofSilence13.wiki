@@ -1,293 +1,93 @@
-Welcome to the DivineGloomofSilence13 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wraith Air Drums and Diver Synth Apps</title>
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-    <style>
-        /* AI Assistant Styles */
-        .ai-button {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            background-color: #4F46E5;
-            color: white;
-            border-radius: 50%;
-            width: 60px;
-            height: 60px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            cursor: pointer;
-            z-index: 1000;
-        }
-
-        .ai-chat {
-            position: fixed;
-            bottom: 90px;
-            right: 20px;
-            background: white;
-            width: 350px;
-            max-height: 400px;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            overflow: hidden;
-            transform: scale(0);
-            transform-origin: bottom right;
-            transition: transform 0.3s ease-in-out;
-            z-index: 1000;
-        }
-
-        .ai-chat.open {
-            transform: scale(1);
-        }
-
-        .ai-chat-header {
-            background-color: #4F46E5;
-            color: white;
-            padding: 10px;
-            font-size: 16px;
-            font-weight: bold;
-            text-align: center;
-        }
-
-        .ai-chat-body {
-            padding: 10px;
-            overflow-y: auto;
-            max-height: 300px;
-            font-size: 14px;
-        }
-
-        .ai-chat-footer {
-            display: flex;
-            padding: 10px;
-            border-top: 1px solid #ddd;
-        }
-
-        .ai-chat-footer input {
-            flex: 1;
-            padding: 8px;
-            border: 1px solid #ddd;
-            border-radius: 4px;
-            margin-right: 10px;
-        }
-
-        .ai-chat-footer button {
-            background-color: #4F46E5;
-            color: white;
-            border: none;
-            padding: 8px 12px;
-            border-radius: 4px;
-            cursor: pointer;
-        }
-
-        .ai-chat-footer button:hover {
-            background-color: #3B3AAE;
-        }
-    </style>
-</head>
-<body class="bg-gray-100 text-gray-800">
-    <div class="container mx-auto p-6">
-        <!-- Existing Content -->
-        <h1 class="text-4xl font-bold mb-4">Wraith Air Drums</h1>
-        <p class="italic mb-6">By LuminousGloomofSilence and Eric Heinricy</p>
-        <p class="mb-6 text-lg">Unleash your creativity with our 8 voice polyphonic drum synthesizer app, designed for musicians on the go!</p>
-
-        <!-- Additional content omitted for brevity -->
-    </div>
-
-    <!-- AI Assistant -->
-    <div class="ai-button" id="aiButton" title="Ask me anything!">
-        <span>AI</span>
-    </div>
-
-    <div class="ai-chat" id="aiChat">
-        <div class="ai-chat-header">Need Help?</div>
-        <div class="ai-chat-body" id="aiChatBody">
-            <p>Hello! How can I assist you today?</p>
-        </div>
-        <div class="ai-chat-footer">
-            <input type="text" id="aiInput" placeholder="Type your question here...">
-            <button id="aiSend">Send</button>
-        </div>
-    </div>
-
-    <script>
-        const aiButton = document.getElementById('aiButton');
-  
-        aiButton.addEventListener('click', () => {
-            aiChat.classList.toggle('open');
-        });
-
-        document.getElementById('aiSend').addEventListener('click', () => {
-            const userMessage = aiInput.value.trim();
-            if (userMessage) {
-                const userMessageElem = document.createElement('p');
-                userMessageElem.textContent = `You: ${userMessage}`;
-                aiChatBody.appendChild(userMessageElem);
-
-                const aiResponseElem = document.createElement('p');
-                aiResponseElem.textContent = "AI: I'll get back to you on that!";
-                aiResponseElem.style.color = '#555';
-                aiChatBody.appendChild(aiResponseElem);
-
-                aiChatBody.scrollTop = aiChatBody.scrollHeight;
-                aiInput.value = '';
-            }
-        });
-    </script>
-</body>
-</html>      const aiChat = document.getElementById('aiChat');
-        const aiInput = document.getElementById('aiInput');
-        const aiChatBody = document.getElementById('aiChatBody');
-
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wraith Air Drums and Diver Synth Apps</title>
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-    <style>
-        /* AI Assistant Styles */
-        .ai-button {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            background-color: #4F46E5;
-            color: white;
-            border-radius: 50%;
-            width: 60px;
-            height: 60px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            cursor: pointer;
-            z-index: 1000;
-        }
-
-        .ai-chat {
-            position: fixed;
-            bottom: 90px;
-            right: 20px;
-            background: white;
-            width: 350px;
-            max-height: 400px;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            overflow: hidden;
-            transform: scale(0);
-            transform-origin: bottom right;
-            transition: transform 0.3s ease-in-out;
-            z-index: 1000;
-        }
-
-        .ai-chat.open {
-            transform: scale(1);
-        }
-
-        .ai-chat-header {
-            background-color: #4F46E5;
-            color: white;
-            padding: 10px;
-            font-size: 16px;
-            font-weight: bold;
-            text-align: center;
-        }
-
-        .ai-chat-body {
-            padding: 10px;
-            overflow-y: auto;
-            max-height: 300px;
-            font-size: 14px;
-        }
-
-        .ai-chat-footer {
-            display: flex;
-            padding: 10px;
-            border-top: 1px solid #ddd;
-        }
-
-        .ai-chat-footer input {
-            flex: 1;
-            padding: 8px;
-            border: 1px solid #ddd;
-            border-radius: 4px;
-            margin-right: 10px;
-        }
-
-        .ai-chat-footer button {
-            background-color: #4F46E5;
-            color: white;
-            border: none;
-            padding: 8px 12px;
-            border-radius: 4px;
-            cursor: pointer;
-        }
-
-        .ai-chat-footer button:hover {
-            background-color: #3B3AAE;
-        }
-    </style>
-</head>
-<body class="bg-gray-100 text-gray-800">
-    <div class="container mx-auto p-6">
-        <!-- Existing Content -->
-        <h1 class="text-4xl font-bold mb-4">Wraith Air Drums</h1>
-        <p class="italic mb-6">By LuminousGloomofSilence and Eric Heinricy</p>
-        <p class="mb-6 text-lg">Unleash your creativity with our 8 voice polyphonic drum synthesizer app, designed for musicians on the go!</p>
-
-        <!-- Additional content omitted for brevity -->
-    </div>
-
-    <!-- AI Assistant -->
-    <div class="ai-button" id="aiButton" title="Ask me anything!">
-        <span>AI</span>
-    </div>
-
-    <div class="ai-chat" id="aiChat">
-        <div class="ai-chat-header">Need Help?</div>
-        <div class="ai-chat-body" id="aiChatBody">
-            <p>Hello! How can I assist you today?</p>
-        </div>
-        <div class="ai-chat-footer">
-            <input type="text" id="aiInput" placeholder="Type your question here...">
-            <button id="aiSend">Send</button>
-        </div>
-    </div>
-
-    <script>
-        const aiButton = document.getElementById('aiButton');
-        const aiChat = document.getElementById('aiChat');
-        const aiInput = document.getElementById('aiInput');
-        const aiChatBody = document.getElementById('aiChatBody');
-
-        aiButton.addEventListener('click', () => {
-            aiChat.classList.toggle('open');
-        });
-
-        document.getElementById('aiSend').addEventListener('click', () => {
-            const userMessage = aiInput.value.trim();
-            if (userMessage) {
-                const userMessageElem = document.createElement('p');
-                userMessageElem.textContent = `You: ${userMessage}`;
-                aiChatBody.appendChild(userMessageElem);
-
-                const aiResponseElem = document.createElement('p');
-                aiResponseElem.textContent = "AI: I'll get back to you on that!";
-                aiResponseElem.style.color = '#555';
-                aiChatBody.appendChild(aiResponseElem);
-
-                aiChatBody.scrollTop = aiChatBody.scrollHeight;
-                aiInput.value = '';
-            }
-        });
-    </script>
-</body>
-</html>
-
+Welcome to the DivineGloomofSilence13 
 wiki!
+Diver: Proto-On
+By LuminousGloomofSilence and Eric Heinricy
+
+Experience the power of sound with our free 8 voice polyphonic subtractive synthesizer, designed for musicians and sound designers!
+
+Features
+8 Voice Polyphony: Create rich and complex soundscapes.
+13 Programmable 16-bit Encoded Current Controlled Oscillators (ICOs): Versatile sound generation capabilities.
+8 Assignable 12-bit Encoded LFOs: Shape your sounds with flexible modulation options.
+Two Assignable ADSR Filters: Control the attack, decay, sustain, and release of your sounds.
+One ADSR Filter Pre-Out: Additional control over your sound output.
+8-bit Sampler: Sample and manipulate your own sounds.
+Piano Roll Feature: Easily compose and edit your musical ideas.
+Compatibility with Wraith Air Drums Synth: Seamless integration for enhanced functionality.
+Dimension Expander: Enhance the spatial quality of your sounds.
+Analog Simulation: Emulate classic analog synth characteristics.
+Delay, Fuzz Generator, and Ping Pong Mode Effects: Add depth and texture to your sound.
+Specifications
+Compatible with iOS and Android devices
+Requires iOS 12.0 or Android 8.0 and above
+Available for free with in-app purchases for additional sound packs and features
+
+
+
+Wraith Air Drums
+By LuminousGloomofSilence Eric Heinricy
+
+Unleash your creativity with our 8 voice polyphonic drum synthesizer app, designed for musicians on the go!
+
+Features
+8 Voice Polyphony: Create rich, layered drum sounds on your mobile device.
+Programmable Step Sequencer: Easily program complex rhythms with a user-friendly interface.
+Sampler: Record and manipulate your own sounds directly from your phone.
+MP3 Recording: Save your creations in high-quality MP3 format for easy sharing.
+Touchscreen Controls: Intuitive controls for a seamless user experience.
+Online/Offline AI Tutor: Get real-time feedback and guidance whether you're connected to the internet or not.
+Specifications
+Compatible with iOS and Android devices
+Requires iOS 12.0 or Android 8.0 and above
+In-app purchases available for additional sound packs
+
+
+
+Diver: Celestial Solution
+By LuminousGloomofSilence and Eric Heinricy
+
+Unlock the potential of sound with our 4 voice polyphonic granular synthesizer, designed to integrate with Wraith Air Drums for intuitive UI controls!
+
+Features
+4 Voice Polyphony: Create lush and evolving textures.
+Granular Synthesis: Manipulate audio samples at the grain level for unique sound design.
+Integration with Wraith Air Drums: Seamless control through the Wraith Air Drums interface.
+Euclidean Patterns: Generate complex rhythmic patterns with ease.
+Random Sequence Generation: Explore new musical ideas with random patterns.
+Programmable MIDI Sequencer: Create and control sequences directly within the app.
+Specifications
+Compatible with iOS and Android devices
+Requires iOS 12.0 or Android 8.0 and above
+In-app purchases available for additional sound packs and features
+
+
+
+Diver Surfer Wavetable Synth
+Enhance your music production with our 12 voice polyphonic wavetable synthesizer, designed to integrate seamlessly with Wraith Air Drums!
+
+Features
+12 Voice Polyphony: Create complex and rich soundscapes.
+Wavetable Synthesis: Explore a wide range of sounds with customizable wavetables.
+Integration with Wraith Air Drums: Plug directly into the Wraith Air Drums app for enhanced functionality.
+Intuitive User Interface: Easily navigate and control parameters with a user-friendly design.
+Real-Time Modulation: Shape your sounds dynamically with real-time modulation capabilities.
+Specifications
+Compatible with iOS and Android devices
+Requires iOS 12.0 or Android 8.0 and above
+In-app purchases available for additional wavetable packs
+
+
+
+8 Voice Polyphonic Drum Synth App
+Unleash your creativity with our 8 voice polyphonic drum synthesizer app, designed for musicians on the go!
+
+Features
+8 Voice Polyphony: Create rich, layered drum sounds on your mobile device.
+Programmable Step Sequencer: Easily program complex rhythms with a user-friendly interface.
+Sampler: Record and manipulate your own sounds directly from your phone.
+MP3 Recording: Save your creations in high-quality MP3 format for easy sharing.
+Touchscreen Controls: Intuitive controls for a seamless user experience.
+Specifications
+Compatible with iOS and Android devices
+Requires iOS 12.0 or Android 8.0 and above
+In-app purchases available for additional sound packs
